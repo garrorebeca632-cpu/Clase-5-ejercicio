@@ -1,0 +1,49 @@
+body {
+    background-color: #7762ff;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo h1 {
+   margin:0;
+   margin-left: 10px;
+   font-size: 50px;
+}
+
+nav ul {
+   display: flex;
+   list-style: none;
+   gab: 20px;
+}
+
+a {
+   text-decoration: none;
+   color: black;
+   font-size: 40px;
+}
+
+button {
+   font-family: "Dongle", sans-serif;
+}
+
+.btn1 {
+   background-color:#7762ff;
+   border: none;
+}
+
+.btn2 {
+   background-color: white;
+   border: none;
+   padding:0 20px;
+   color: #7762ff;
+   border-radius: 30px;
+}
+
+header {
+   display: flex;
+   justify-content: space-between;
+}
